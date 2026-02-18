@@ -1,4 +1,5 @@
-# Activity Logger Desktop
+# Slog Log
+## Log your daily slog
 
 Desktop activity logger with local AI classification (Ollama) and optional Claude analysis. Built with Electron, React, and Vite.
 
