@@ -49,7 +49,7 @@ Outputs a packaged app to the `release/` directory.
 ## Claude API Setup (optional)
 
 1. Get an API key from https://console.anthropic.com
-2. Paste it in the app's Settings tab under Claude API Key
+2. Store it as a system variable under ANTHROPIC_API_KEY
 
 ## Importing Data from Claude Artifact
 
